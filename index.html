@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>USA Home Solutions | Houston TX</title>
-<meta name="description" content="Request HVAC, AC repair and home improvement services in Houston, Texas.">
+<meta name="description" content="Request plumbing, HVAC and home repair services in Houston, Texas.">
 
 <style>
 * { box-sizing: border-box; }
@@ -44,7 +44,6 @@ nav a {
 }
 
 .hero h1 { font-size: 38px; }
-
 .hero p { line-height: 1.7; }
 
 .btn {
@@ -126,8 +125,8 @@ footer {
 </header>
 
 <div class="hero" id="home">
-  <h1>Home Service Solutions in Houston, TX</h1>
-  <p>Explore HVAC repair, air conditioning and home improvement services.</p>
+  <h1>Plumbing & Home Services in Houston, TX</h1>
+  <p>Looking for local home service assistance in Houston, Texas?</p>
   <a class="btn" href="#contact">Request Service</a>
 </div>
 
@@ -135,68 +134,77 @@ footer {
   <h2>Our Home Services</h2>
 
   <div class="services">
+
+    <div class="service">
+      <h3>Plumbing</h3>
+      <p>Leak repair, drain cleaning and plumbing assistance.</p>
+    </div>
+
     <div class="service">
       <h3>AC Repair</h3>
-      <p>Explore air conditioning repair options in Houston, Texas.</p>
+      <p>Air conditioning service requests.</p>
     </div>
 
     <div class="service">
       <h3>HVAC Installation</h3>
-      <p>Heating and cooling installation solutions.</p>
+      <p>Heating and cooling installation inquiries.</p>
     </div>
 
     <div class="service">
       <h3>Heating Repair</h3>
-      <p>Home heating repair information and assistance.</p>
+      <p>Home heating service requests.</p>
     </div>
+
   </div>
 </section>
 
 <section id="contact">
   <h2>Request a Service</h2>
-  <p>Submit your details and our team will contact you.</p>
+  <p>Submit your details and we will review your request.</p>
 
   <div class="contact-box">
 
-    <form action="https://formsubmit.co/usahomesolutions.contact@gmail.com"
+    <form action="https://formspree.io/f/xzegjnkq"
           method="POST">
 
       <input type="hidden" name="_subject"
-             value="New USA Home Solutions Customer Request">
+        value="New USA Home Solutions Customer Request">
 
-      <input type="hidden" name="_template" value="table">
+      <input type="text" name="_gotcha"
+        style="display:none">
 
-      <input type="hidden" name="_captcha" value="true">
+      <input type="text" name="name"
+        placeholder="Your Full Name" required>
 
-      <input type="text" name="Customer Name"
-             placeholder="Your Full Name" required>
+      <input type="email" name="email"
+        placeholder="Your Email Address" required>
 
-      <input type="email" name="Email"
-             placeholder="Your Email Address" required>
+      <input type="tel" name="phone"
+        placeholder="Your Phone Number" required>
 
-      <input type="tel" name="Phone"
-             placeholder="Your Phone Number" required>
+      <input type="text" name="zip_code"
+        placeholder="Houston ZIP Code" required>
 
-      <input type="text" name="ZIP Code"
-             placeholder="Houston ZIP Code" required>
-
-      <select name="Service Required" required>
+      <select name="service" required>
         <option value="">Select a Service</option>
+        <option>Plumbing</option>
+        <option>Drain Cleaning</option>
+        <option>Leak Repair</option>
         <option>AC Repair</option>
         <option>HVAC Installation</option>
         <option>Heating Repair</option>
-        <option>Other Home Service</option>
       </select>
 
-      <textarea name="Message"
-                placeholder="Describe your service needs..."
-                required></textarea>
+      <textarea name="message"
+        placeholder="Describe your service needs..."
+        required></textarea>
 
       <button class="btn" type="submit">
         Submit Request
       </button>
 
     </form>
+
   </div>
 </section>
 
@@ -207,19 +215,3 @@ footer {
 
 </body>
 </html>
-<!-- modify this form HTML and place wherever you want your form -->
-<form
-  action="https://formspree.io/f/xzegjnkq"
-  method="POST"
->
-  <label>
-    Your email:
-    <input type="email" name="email">
-  </label>
-  <label>
-    Your message:
-    <textarea name="message"></textarea>
-  </label>
-  <!-- your other form fields go here -->
-  <button type="submit">Send</button>
-</form>
