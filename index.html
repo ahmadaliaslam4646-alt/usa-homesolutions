@@ -1,11 +1,18 @@
+Bilkul! Neeche complete website code hai. Ismein aapka email **usahomesolutions.contact\@gmail.com** footer mein add kar diya hai. Email par click karne se visitor apni email app se message bhej sakta hai.
+
+Google Analytics, Formspree aur Knocket Chat ki purani settings bhi same hain. Website mein koi photo nahi hai.
+
+```
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>USA Home Solutions | Houston TX</title>
-<meta name="description" content="Submit plumbing, AC repair, HVAC and heating service requests in Houston, Texas.">
 
+<title>USA Home Solutions | Houston TX</title>
+<meta name="description" content="Request plumbing, AC repair, HVAC and home services in Houston, Texas.">
+
+<!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-VWR2V85GXH"></script>
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -15,230 +22,661 @@ gtag('config', 'G-VWR2V85GXH');
 </script>
 
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;color:#102b50;background:#fff}
-header{height:auto;min-height:70px;background:#06234b;color:white;padding:12px 5%;display:flex;align-items:center;justify-content:space-between;gap:15px}
-.logo{font-size:27px;font-weight:bold}
-.logo span{color:#ffad00}
-nav{display:flex;gap:28px;flex-wrap:wrap}
-nav a{color:white;text-decoration:none;font-weight:bold;font-size:15px}
-nav a:hover{color:#ffad00}
-
-.hero{
-min-height:315px;
-display:flex;
-align-items:center;
-padding:35px 6%;
-color:white;
-background:linear-gradient(90deg,rgba(0,29,70,.95),rgba(0,45,95,.65),rgba(0,0,0,.1)),url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1800&q=85') center/cover;
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
-.hero-content{max-width:650px}
-.tag{display:inline-block;background:#ffad00;color:#102b50;padding:8px 17px;border-radius:25px;font-weight:bold;margin-bottom:12px}
-.hero h1{font-size:43px;line-height:1.15;margin-bottom:15px}
-.hero h1 span{color:#ffad00}
-.hero p{font-size:18px;line-height:1.5}
-.btn{display:inline-block;background:#ffad00;color:#102b50;text-decoration:none;border:0;border-radius:7px;padding:14px 25px;font-size:16px;font-weight:bold;cursor:pointer;margin-top:20px}
-.btn:hover{background:#ffc447}
 
-section{padding:35px 5%}
-.section-heading{text-align:center;margin-bottom:25px}
-.section-heading h2{font-size:34px;margin-bottom:5px}
-.section-heading p{color:#53647b}
-
-.services{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.service{display:flex;align-items:center;background:white;border:1px solid #dce4ef;border-radius:10px;overflow:hidden;box-shadow:0 5px 18px #102b5015;min-height:135px}
-.service img{width:42%;height:135px;object-fit:cover}
-.service-info{padding:12px;text-align:center}
-.service h3{font-size:18px;color:#06458b;margin-bottom:8px}
-.service p{font-size:13px;color:#27364c;line-height:1.5}
-
-.lower{display:grid;grid-template-columns:1.4fr 1fr;gap:20px;background:#eaf3ff;padding:35px 5%;align-items:center}
-.why h2{font-size:32px;margin-bottom:5px}
-.why>p{font-size:17px;margin-bottom:25px}
-.features{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.feature{text-align:center;padding:15px 8px;border-right:1px solid #9bb6da}
-.feature:last-child{border:0}
-.feature .icon{font-size:35px;margin-bottom:8px}
-.feature h3{font-size:17px;margin-bottom:8px}
-.feature p{font-size:14px;line-height:1.5}
-
-.contact-box{background:#06234b;color:white;padding:25px;border-radius:13px;box-shadow:0 5px 20px #102b5025}
-.contact-box h2{font-size:25px;margin-bottom:5px}
-.contact-box>p{font-size:14px;margin-bottom:15px;color:#e2eafa}
-form{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-input,select,textarea{width:100%;padding:12px;border:1px solid #d5deeb;border-radius:6px;font-size:14px;min-width:0}
-textarea{grid-column:1/-1;min-height:75px;resize:vertical}
-form button{grid-column:1/-1;margin-top:0;width:100%}
-.note{font-size:12px;text-align:center;margin-top:10px;color:#dce8f7}
-
-footer{background:#06234b;color:white;padding:22px 5%;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
-footer p{font-size:13px;color:#dce8f7}
-footer a{color:white;text-decoration:none;margin:0 7px}
-
-@media(max-width:900px){
-.services{grid-template-columns:repeat(2,1fr)}
-.lower{grid-template-columns:1fr}
+html {
+  scroll-behavior: smooth;
 }
-@media(max-width:600px){
-header{justify-content:center;text-align:center}
-.logo{font-size:23px}
-nav{justify-content:center;gap:16px}
-nav a{font-size:13px}
-.hero{min-height:330px;padding:40px 6%;background-position:center}
-.hero h1{font-size:32px}
-.hero p{font-size:15px}
-section{padding:35px 5%}
-.section-heading h2{font-size:27px}
-.services{grid-template-columns:1fr}
-.service img{width:40%}
-.lower{padding:30px 5%}
-.why h2{font-size:27px}
-.features{grid-template-columns:1fr}
-.feature{border-right:0;border-bottom:1px solid #9bb6da}
-.contact-box{padding:18px}
-.contact-box h2{font-size:22px}
-form{grid-template-columns:1fr}
-textarea,form button{grid-column:1}
-footer{justify-content:center;text-align:center}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #172033;
+  background: #f5f8fc;
+  line-height: 1.6;
+}
+
+/* HEADER */
+
+header {
+  background: #102b50;
+  color: white;
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #ffad00;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+nav a:hover {
+  color: #ffad00;
+}
+
+/* HERO */
+
+.hero {
+  text-align: center;
+  padding: 90px 20px;
+  background: linear-gradient(120deg, #102b50, #1765a4);
+  color: white;
+}
+
+.hero-content {
+  max-width: 800px;
+  margin: auto;
+}
+
+.hero .tag {
+  display: inline-block;
+  background: #ffad00;
+  color: #102b50;
+  padding: 7px 18px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+
+.hero h1 {
+  font-size: 42px;
+  line-height: 1.2;
+  margin-bottom: 18px;
+}
+
+.hero h1 span {
+  color: #ffad00;
+}
+
+.hero p {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #edf4ff;
+}
+
+.btn {
+  display: inline-block;
+  background: #ffad00;
+  color: #172033;
+  padding: 14px 27px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 15px;
+  margin-top: 20px;
+  border: none;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.btn:hover {
+  background: #ffc447;
+  transform: translateY(-2px);
+}
+
+/* SERVICES */
+
+section {
+  padding: 60px 7%;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.section-heading h2 {
+  font-size: 32px;
+  color: #102b50;
+  margin-bottom: 8px;
+}
+
+.section-heading p {
+  color: #66758b;
+}
+
+.services {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.service {
+  background: white;
+  padding: 30px 20px;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px solid #e1e8f0;
+  box-shadow: 0 5px 20px #102b5010;
+  transition: .2s;
+}
+
+.service:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px #102b5020;
+}
+
+.service-icon {
+  width: 65px;
+  height: 65px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  background: #eaf3ff;
+  color: #1765a4;
+  font-size: 32px;
+}
+
+.service h3 {
+  color: #1765a4;
+  font-size: 19px;
+  margin-bottom: 10px;
+}
+
+.service p {
+  color: #66758b;
+  font-size: 14px;
+}
+
+/* WHY US */
+
+.why-section {
+  background: #eaf3ff;
+  padding: 60px 7%;
+  text-align: center;
+}
+
+.why-section h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.why-section > p {
+  color: #53647b;
+  margin-bottom: 35px;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.feature {
+  background: white;
+  padding: 28px 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px #102b5010;
+}
+
+.feature-icon {
+  font-size: 35px;
+  margin-bottom: 12px;
+}
+
+.feature h3 {
+  color: #1765a4;
+  margin-bottom: 8px;
+}
+
+.feature p {
+  font-size: 14px;
+  color: #66758b;
+}
+
+/* CONTACT */
+
+.contact-section {
+  padding: 60px 7%;
+  text-align: center;
+}
+
+.contact-section > h2 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.contact-section > p {
+  color: #66758b;
+}
+
+.contact-box {
+  background: #102b50;
+  color: white;
+  max-width: 650px;
+  margin: 30px auto 0;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 8px 25px #102b5025;
+  text-align: left;
+}
+
+.contact-box h3 {
+  font-size: 23px;
+  margin-bottom: 5px;
+}
+
+.contact-box > p {
+  color: #dce8f7;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #d5deeb;
+  border-radius: 7px;
+  font-size: 14px;
+  font-family: Arial, sans-serif;
+  min-width: 0;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: 2px solid #ffad00;
+  border-color: #ffad00;
+}
+
+textarea {
+  grid-column: 1 / -1;
+  min-height: 110px;
+  resize: vertical;
+}
+
+form button {
+  grid-column: 1 / -1;
+  width: 100%;
+  margin-top: 0;
+}
+
+.note {
+  text-align: center;
+  color: #dce8f7;
+  font-size: 12px;
+  margin-top: 14px;
+}
+
+/* FOOTER */
+
+footer {
+  background: #102b50;
+  color: white;
+  padding: 30px 7%;
+  text-align: center;
+}
+
+footer .logo {
+  margin-bottom: 10px;
+}
+
+footer p {
+  font-size: 14px;
+  color: #dce8f7;
+  margin: 7px 0;
+}
+
+.footer-links {
+  margin: 15px 0;
+}
+
+.footer-links a {
+  color: white;
+  text-decoration: none;
+  margin: 0 12px;
+  font-size: 14px;
+}
+
+.footer-links a:hover {
+  color: #ffad00;
+}
+
+.email-link {
+  color: #ffad00;
+  text-decoration: none;
+}
+
+.email-link:hover {
+  text-decoration: underline;
+}
+
+/* TABLET */
+
+@media(max-width: 900px) {
+  .services {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .features {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* MOBILE */
+
+@media(max-width: 600px) {
+  header {
+    justify-content: center;
+    text-align: center;
+    padding: 18px 5%;
+  }
+
+  .logo {
+    font-size: 22px;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 15px;
+  }
+
+  nav a {
+    font-size: 13px;
+  }
+
+  .hero {
+    padding: 65px 20px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .hero p {
+    font-size: 15px;
+  }
+
+  section {
+    padding: 45px 5%;
+  }
+
+  .section-heading h2,
+  .why-section h2,
+  .contact-section > h2 {
+    font-size: 26px;
+  }
+
+  .services {
+    grid-template-columns: 1fr;
+  }
+
+  .features {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-box {
+    padding: 20px;
+  }
+
+  .contact-box h3 {
+    font-size: 20px;
+  }
+
+  form {
+    grid-template-columns: 1fr;
+  }
+
+  textarea,
+  form button {
+    grid-column: 1;
+  }
+
+  .footer-links a {
+    display: inline-block;
+    margin: 5px 8px;
+  }
 }
 </style>
 </head>
 
 <body>
 
+<!-- HEADER -->
+
 <header>
-<div class="logo">USA <span>Home Solutions</span></div>
-<nav>
-<a href="#home">⌂ Home</a>
-<a href="#services">⚙ Services</a>
-<a href="#about">★ Why Us</a>
-<a href="#contact">✉ Contact</a>
-</nav>
+  <div class="logo">USA <span>Home Solutions</span></div>
+
+  <nav>
+    <a href="#home">⌂ Home</a>
+    <a href="#services">⚙ Services</a>
+    <a href="#about">★ Why Us</a>
+    <a href="#contact">✉ Contact</a>
+  </nav>
 </header>
 
+<!-- HERO -->
+
 <div class="hero" id="home">
-<div class="hero-content">
-<div class="tag">HOME SERVICE REQUESTS</div>
-<h1>Reliable Home Service Assistance in <span>Houston, TX</span></h1>
-<p>Looking for plumbing, air conditioning or heating assistance? Submit your service request today.</p>
-<a href="#contact" class="btn">➤ Request Service →</a>
+  <div class="hero-content">
+
+    <div class="tag">HOME SERVICE REQUESTS</div>
+
+    <h1>
+      Plumbing & Home Services in
+      <span>Houston, TX</span>
+    </h1>
+
+    <p>
+      Looking for local home service assistance in Houston, Texas?
+      Submit your service request today.
+    </p>
+
+    <a class="btn" href="#contact">
+      ➤ Request Service
+    </a>
+
+  </div>
 </div>
-</div>
+
+<!-- SERVICES -->
 
 <section id="services">
-<div class="section-heading">
-<h2>Our Home Services</h2>
-<p>Explore our home service request categories in Houston, Texas.</p>
-</div>
 
-<div class="services">
+  <div class="section-heading">
+    <h2>Our Home Services</h2>
+    <p>Explore our home service request categories in Houston, Texas.</p>
+  </div>
 
-<div class="service">
-<img src="https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?auto=format&fit=crop&w=500&q=80" alt="Plumbing faucet">
-<div class="service-info">
-<h3>Plumbing</h3>
-<p>Leak repair, drain cleaning and general plumbing assistance.</p>
-</div>
-</div>
+  <div class="services">
 
-<div class="service">
-<img src="https://images.unsplash.com/photo-1631545806609-7b4b6c2e8c8b?auto=format&fit=crop&w=500&q=80" alt="Air conditioning">
-<div class="service-info">
-<h3>AC Repair</h3>
-<p>Air conditioning repair and cooling service requests.</p>
-</div>
-</div>
+    <div class="service">
+      <div class="service-icon">🔧</div>
+      <h3>Plumbing</h3>
+      <p>Leak repair, drain cleaning and plumbing assistance.</p>
+    </div>
 
-<div class="service">
-<img src="https://images.unsplash.com/photo-1631545806609-7b4b6c2e8c8b?auto=format&fit=crop&w=500&q=80" alt="HVAC equipment">
-<div class="service-info">
-<h3>HVAC Installation</h3>
-<p>Heating and cooling installation inquiries.</p>
-</div>
-</div>
+    <div class="service">
+      <div class="service-icon">❄️</div>
+      <h3>AC Repair</h3>
+      <p>Air conditioning repair and cooling service requests.</p>
+    </div>
 
-<div class="service">
-<img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=500&q=80" alt="Modern home">
-<div class="service-info">
-<h3>Heating Repair</h3>
-<p>Home heating repair and maintenance requests.</p>
-</div>
-</div>
+    <div class="service">
+      <div class="service-icon">⚙️</div>
+      <h3>HVAC Installation</h3>
+      <p>Heating and cooling installation inquiries.</p>
+    </div>
 
-</div>
+    <div class="service">
+      <div class="service-icon">🔥</div>
+      <h3>Heating Repair</h3>
+      <p>Home heating service requests.</p>
+    </div>
+
+  </div>
 </section>
 
-<div class="lower" id="about">
+<!-- WHY CHOOSE US -->
 
-<div class="why">
-<h2>Why Choose USA Home Solutions?</h2>
-<p>A simple way to submit your home service needs.</p>
+<section class="why-section" id="about">
 
-<div class="features">
-<div class="feature">
-<div class="icon">🛡️</div>
-<h3>Easy Requests</h3>
-<p>Submit your service details online.</p>
-</div>
+  <h2>Why Choose USA Home Solutions?</h2>
 
-<div class="feature">
-<div class="icon">⌂</div>
-<h3>Multiple Services</h3>
-<p>Plumbing, AC, HVAC and heating categories.</p>
-</div>
+  <p>A simple way to submit your home service needs.</p>
 
-<div class="feature">
-<div class="icon">🤝</div>
-<h3>Service Support</h3>
-<p>Submit your home service inquiry in Houston.</p>
-</div>
-</div>
-</div>
+  <div class="features">
 
-<div class="contact-box" id="contact">
-<h2>➤ Request a Home Service</h2>
-<p>Complete the form below to submit your service inquiry.</p>
+    <div class="feature">
+      <div class="feature-icon">🛡️</div>
+      <h3>Easy Requests</h3>
+      <p>Submit your service details online through our request form.</p>
+    </div>
 
-<form action="https://formspree.io/f/xzegjnkq" method="POST">
+    <div class="feature">
+      <div class="feature-icon">🏠</div>
+      <h3>Multiple Services</h3>
+      <p>Plumbing, AC, HVAC and heating service categories.</p>
+    </div>
 
-<input type="hidden" name="_subject" value="New USA Home Solutions Customer Request">
-<input type="text" name="_gotcha" style="display:none">
+    <div class="feature">
+      <div class="feature-icon">🤝</div>
+      <h3>Service Support</h3>
+      <p>Send your inquiry for review by our service team.</p>
+    </div>
 
-<input type="text" name="name" placeholder="Full Name" autocomplete="name" required>
-<input type="email" name="email" placeholder="Email Address" autocomplete="email" required>
-<input type="tel" name="phone" placeholder="Phone Number" autocomplete="tel" required>
-<input type="text" name="zip_code" placeholder="Houston ZIP Code" autocomplete="postal-code" required>
+  </div>
+</section>
 
-<select name="service" required>
-<option value="">Select a Service</option>
-<option>Plumbing</option>
-<option>Drain Cleaning</option>
-<option>Leak Repair</option>
-<option>AC Repair</option>
-<option>HVAC Installation</option>
-<option>Heating Repair</option>
-</select>
+<!-- CONTACT -->
 
-<textarea name="message" placeholder="Describe Your Needs..." required></textarea>
+<section class="contact-section" id="contact">
 
-<button class="btn" type="submit">➤ Submit Service Request →</button>
-</form>
+  <h2>Request a Home Service</h2>
 
-<div class="note">🔒 Your information will be submitted for review.</div>
-</div>
-</div>
+  <p>Submit your details and we will review your request.</p>
+
+  <div class="contact-box">
+
+    <h3>➤ Customer Service Request</h3>
+
+    <p>Complete the form below to submit your inquiry.</p>
+
+    <form action="https://formspree.io/f/xzegjnkq" method="POST">
+
+      <input type="hidden"
+        name="_subject"
+        value="New USA Home Solutions Customer Request">
+
+      <input type="text"
+        name="_gotcha"
+        style="display:none">
+
+      <input
+        type="text"
+        name="name"
+        placeholder="Your Full Name"
+        autocomplete="name"
+        required>
+
+      <input
+        type="email"
+        name="email"
+        placeholder="Your Email Address"
+        autocomplete="email"
+        required>
+
+      <input
+        type="tel"
+        name="phone"
+        placeholder="Your Phone Number"
+        autocomplete="tel"
+        required>
+
+      <input
+        type="text"
+        name="zip_code"
+        placeholder="Houston ZIP Code"
+        autocomplete="postal-code"
+        required>
+
+      <select name="service" required>
+        <option value="">Select a Service</option>
+        <option>Plumbing</option>
+        <option>Drain Cleaning</option>
+        <option>Leak Repair</option>
+        <option>AC Repair</option>
+        <option>HVAC Installation</option>
+        <option>Heating Repair</option>
+      </select>
+
+      <textarea
+        name="message"
+        placeholder="Describe your service needs..."
+        required></textarea>
+
+      <button class="btn" type="submit">
+        Submit Service Request →
+      </button>
+
+    </form>
+
+    <div class="note">
+      🔒 Your information will be submitted for review.
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
 
 <footer>
-<div class="logo">⌂ USA <span>Home Solutions</span></div>
-<p>📍 Home Service Requests | Houston, Texas</p>
-<p>
-<a href="#home">⌂ Home</a>
-<a href="#services">⚙ Services</a>
-<a href="#contact">✉ Contact</a>
-</p>
-<p>© 2026 USA Home Solutions. All rights reserved.</p>
+
+  <div class="logo">USA <span>Home Solutions</span></div>
+
+  <p>Home Service Requests | Houston, Texas</p>
+
+  <p>
+    Email:
+    <a class="email-link"
+       href="mailto:usahomesolutions.contact@gmail.com">
+      usahomesolutions.contact@gmail.com
+    </a>
+  </p>
+
+  <div class="footer-links">
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#about">Why Us</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <p>© 2026 USA Home Solutions. All rights reserved.</p>
+
 </footer>
+
+<!-- EXISTING CHAT WIDGET -->
 
 <script src="https://trtc.io/knocket-sdk/sdk.js?identifier=a4e02130bc02363fed&v=1798029585502" async></script>
 
