@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ahmadaliaslam4646-alt.github.io/usa-homesolutions/sitemap.xml
